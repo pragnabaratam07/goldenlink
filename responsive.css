@@ -1,0 +1,155 @@
+
+/* ==========================================
+   GoldenLink - Mobile Responsive Styles
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  /* Prevent horizontal overflow */
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* Home hero */
+  .hero {
+    padding-block: 40px;
+  }
+
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 9vw, 2.8rem);
+    overflow-wrap: anywhere;
+  }
+
+  .hero__tagline {
+    font-size: 1rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero__meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* Browser readiness panel */
+  .hero-panel {
+    width: 100%;
+    min-width: 0;
+    padding: 18px;
+  }
+
+  .hero-panel__header {
+    flex-wrap: wrap;
+  }
+
+  /* Emergency stages */
+  .grid--3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .role-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .transparency-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Page headings */
+  .page-hero__row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .page-hero__heading {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Dashboard layouts */
+  .dashboard-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .workspace-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workspace-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  /* Prevent wide content from breaking the screen */
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  input,
+  select,
+  textarea {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .hero-panel {
+    padding: 14px;
+  }
+
+  .hero-pipeline-mini {
+    gap: 6px;
+  }
+
+  .hero-pipeline-mini__step {
+    padding: 8px 4px;
+  }
+
+  .dashboard-kpis {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .page-hero__icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .section {
+    padding-block: 32px;
+  }
+}

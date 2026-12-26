@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GoldenLink – Closing India's Golden Hour Gap. Emergency care coordination prototype connecting road accident detection, bystander first aid, and capability-based hospital pre-alerts.">
+  <meta name="theme-color" content="#0B192C">
+  <title>GoldenLink — Closing India's Golden Hour Gap</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+
+  <!-- Optional typography enhancement with instant system font fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Design System & Modular Stylesheets -->
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <link rel="stylesheet" href="./css/crash-detection.css">
+  <link rel="stylesheet" href="./css/first-aid.css">
+  <link rel="stylesheet" href="./css/hospital-finder.css">
+  <link rel="stylesheet" href="./css/ambulance-dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Transparent Prototype Notice Strip -->
+  <div class="utility-banner" role="region" aria-label="Prototype environment notice">
+    <div class="container utility-banner__inner">
+      <div class="utility-banner__left">
+        <span class="status-dot status-dot--amber" aria-hidden="true"></span>
+        <span><strong>Prototype / Demo Environment</strong> — No live ambulances, dispatch centers, or hospitals are connected.</span>
+      </div>
+      <div class="utility-banner__right">
+        <span class="utility-banner__label">Real emergency in India:</span>
+        <a href="tel:112" class="utility-banner__link" aria-label="Dial 112 National Emergency Number">112</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:108" class="utility-banner__link" aria-label="Dial 108 Ambulance Helpline">108</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Application Header (hydrated by js/components/navbar.js) -->
+  <header id="app-header" class="app-header" role="banner"></header>
+
+  <!-- Mobile Navigation Drawer (hydrated by js/components/navbar.js) -->
+  <div id="mobile-drawer" class="mobile-drawer" hidden aria-hidden="true"></div>
+
+  <!-- Active Route Content Area -->
+  <main id="main-content" class="app-main" tabindex="-1" aria-live="polite">
+    <div class="container page-loading-fallback">
+      <div class="state-panel state-panel--loading">
+        <div class="spinner" aria-hidden="true"></div>
+        <h1 class="state-panel__title">Loading GoldenLink…</h1>
+        <p class="state-panel__message">Preparing emergency response modules and checking browser API support.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer id="app-footer" class="app-footer" role="contentinfo"></footer>
+
+  <!-- Accessible Emergency Quick-Access Modal Root -->
+  <div id="modal-root" class="modal-root" hidden aria-hidden="true"></div>
+
+  <!-- Non-blocking Toast Notifications -->
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Fallback message if JavaScript is disabled -->
+  <noscript>
+    <div class="noscript-banner">
+      <strong>JavaScript Required:</strong> GoldenLink relies on modular ES6 JavaScript and browser APIs. Please enable JavaScript in your browser to run the platform.
+    </div>
+  </noscript>
+
+  <!-- Application Entry Module -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
